@@ -1,0 +1,6 @@
+method,time_ms,visited,relaxed,memory_kb
+A* (Manhattan),0.476742,1822.5,2390.42,85.8733
+A* (Euclidean),0.735928,3098.11,4019,83.6998
+A* (h=0 / Dijkstra),0.782789,4817.71,5338.82,82.7575
+Bellman-Ford (early),6.27934,68.59,57833.4,75
+Bellman-Ford (std),198.764,6399,57833.4,75
